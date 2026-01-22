@@ -1,0 +1,19 @@
+.flexer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.product-card{
+    max-width: 150px;
+}
+
+.product-card:hover{
+    transform: scale(1.05);
+    transition: transform 0.1s;
+    cursor: pointer;
+}
+
+.sort-dropdown{
+    margin-left: 20px;
+}
